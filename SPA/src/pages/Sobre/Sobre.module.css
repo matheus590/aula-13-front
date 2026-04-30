@@ -1,0 +1,47 @@
+.container { 
+  max-width: 900px; 
+  margin: 0 auto; 
+  text-align: center; 
+  padding: 40px 20px;
+  align-items: center;
+}
+
+.descricao { 
+  font-size: 1.1rem; 
+  color: #64748b; 
+  margin-bottom: 3rem; 
+  line-height: 1.6;
+}
+
+.mvvGrid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  gap: 24px; 
+}
+
+.item { 
+  padding: 24px 20px; 
+  background: #ffffff; 
+  border: 1px solid #e2e8f0;
+  border-radius: 8px; 
+  border-bottom: 4px solid #0284c7; 
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item h3 {
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.item p {
+  color: #64748b;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
